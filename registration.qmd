@@ -1,0 +1,67 @@
+---
+title: "Registration"
+format:
+  html:
+    toc: false
+---
+```{r, echo=F, results=F, message=F, warning=F}
+library(tibble)
+library(dplyr)
+library(kableExtra)
+
+registration <- list()
+
+
+
+registration$in_person <- tribble(
+  ~"Type", ~"Regular", ~"ROeS member", ~"Student",
+  "Early-bird", 330, 250, 80,
+  "Full", 410, 330,	150
+)
+
+registration$single_day <- tribble(
+  ~"Type", ~"Regular", 
+  "Early-bird, Single Day", 120,
+  "Full, Single Day", 180
+)
+
+registration$short_courses <- tribble(
+  ~"Type", ~"Regular", ~"ROeS member", ~"Student",
+  "Short courses", 120, 90, 50
+) 
+
+for (reg_type in names(registration)){
+  registration[[reg_type]] <- registration[[reg_type]] |>
+    mutate(across(where(is.numeric), \(x){paste0(x, " CHF")}))
+}
+
+print_reg_table <- function(tbl) {
+  kable(tbl, align="r") |>
+  column_spec(1, width = "40%") |>
+  kable_styling(bootstrap_options = c("striped", "hover"))
+}
+```
+
+## Registration Fees
+
+### In-person attendance (without short courses)
+```{r, echo=F, include=T}
+registration$in_person |>
+  print_reg_table() 
+```
+
+### Single day in-person attendance (without short courses)
+```{r, echo=F, include=T}
+registration$single_day |>
+  print_reg_table()
+```
+
+### Short courses
+```{r, echo=F, include=T}
+registration$short_courses |>
+  print_reg_table()
+```
+
+### Conference dinner
+
+TBD
