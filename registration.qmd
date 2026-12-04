@@ -27,7 +27,7 @@ registration$single_day <- tribble(
 
 registration$short_courses <- tribble(
   ~"Type", ~"Regular", ~"ROeS member", ~"Student",
-  "Short courses", 120, 90, 50
+  "Short course", 120, 90, 50
 ) 
 
 for (reg_type in names(registration)){
@@ -56,7 +56,7 @@ registration$single_day |>
   print_reg_table()
 ```
 
-### Short courses
+### Short courses (half-day)
 ```{r, echo=F, include=T}
 registration$short_courses |>
   print_reg_table()
