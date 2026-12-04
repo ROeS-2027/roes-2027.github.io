@@ -50,7 +50,7 @@ registration$in_person |>
   print_reg_table() 
 ```
 
-### Single day in-person attendance (without short courses)
+### Tuesday single day in-person pass ("Pharma-Day")  
 ```{r, echo=F, include=T}
 registration$single_day |>
   print_reg_table()

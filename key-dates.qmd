@@ -36,10 +36,8 @@ key_dates <- list(
   "Abstract Submissions" =
     tribble(
       ~ Item, ~ Date,
-      "Call", ymd("2024-11-27"),
-      "Submission opens", ymd("2024-12-09"),
-      "Deadline", ymd("2025-02-14"),
-      "Notifications sent", ymd("2025-03-21")
+      "Deadline", ymd("2027-02-26"),
+      "Notifications sent", ymd("2027-03-25")
     ),
   "Award Applications" =
     tribble(
@@ -65,7 +63,9 @@ key_dates <- list(
 key_dates[["Invited Sessions"]] <- key_dates[["Pre-conference Course Submission"]]
 
 tidy_kable <- function(data, type) {
+  past <- integer(0)
   if (class(data$Date[0]) == "Date") {
+    past <- which(data$Date < Sys.Date())
     data <- mutate(data, Date = format(Date, "%A, %d %B %Y"))
   }
 
@@ -77,6 +77,10 @@ tidy_kable <- function(data, type) {
     ) |> 
     column_spec(column = 1, width = "160px")
     # column_spec(column = 2, width = "70%") 
+
+  if (length(past) > 0) {
+    tbl <- row_spec(tbl, past, color = "#999999")
+  }
     
   return(tbl)
 }
@@ -96,6 +100,13 @@ key_dates[["Pre-conference Course Submission"]] |>
 
 ```{r echo=F, message=F, warning=F}
 key_dates[["Invited Sessions"]] |>
+  tidy_kable()
+```
+
+## Abstract submissions
+
+```{r echo=F, message=F, warning=F}
+key_dates[["Abstract Submissions"]] |>
   tidy_kable()
 ```
 

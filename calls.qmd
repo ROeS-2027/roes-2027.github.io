@@ -7,7 +7,7 @@ format:
 title: "Calls"
 ---
 
-## Invited and topic-contributed sessions, short courses
+## Invited and topic-contributed sessions, short courses, abstracts
 
 The 35^th^ Conference of the Austro-Swiss Region (ROeS), *Augmenting Statistics: Better and faster data-driven decisions*, will take place in Bern, Switzerland, from 16^th^ to 19^th^ August 2027.
 
@@ -18,6 +18,8 @@ We are pleased to announce that the calls for invited and topic-contributed sess
 - [Short courses](#short-courses)
 
 Deadline for all three categories is Friday, December 11^th^, 2026 with notification of acceptance by Wednesday, December 23^rd^, 2026.
+
+The [call for abstracts](#abstracts) is also open, with a deadline of Friday, February 26^th^, 2027 and notification of acceptance by Thursday, March 25^th^, 2027.
 
 If you have questions regarding the calls, please contact us at [organizers\@roes2027.org](mailto:organizers@roes2027.org){.email}
 
@@ -181,3 +183,63 @@ Fields marked with \* are mandatory.
 
 - I understand that the reimbursement provided for a half-day course covers only one instructor.\*
 - I acknowledge that the conference organizers reserve the right to cancel an accepted short course if registration numbers are insufficient.\*
+
+## Abstracts
+
+<i class="bi bi-file-earmark-pdf"></i> [Download the call for abstracts (PDF)](data/1_ROeS2027%20Call_for_Abstracts_v26Nov2026.pdf){target="_blank"}
+
+We invite submissions of abstracts on topics related to the conference theme '*Augmenting Statistics: Better and faster data-driven decisions*'. Oral presentations are limited to ***20 minutes***, including Q&A. Please note that each speaker may give *only one talk* at the conference. This restriction does not apply to discussants or panellists.
+
+The ROeS organizers are committed to promoting diversity and inclusion in the scientific program.
+
+Please submit abstracts via [ConfTool](https://www.conftool.pro/roes2027). For questions or technical assistance please contact [organizers\@roes2027.org](mailto:organizers@roes2027.org){.email}.
+
+**Deadline:** February 26, 2027  
+**Notification of acceptance:** March 25, 2027
+
+### Information requested during submission
+
+When submitting your abstract, you will be asked to
+
+- indicate your preference for an oral or poster presentation. The ROeS Scientific Committee reserves the right to reassign oral submissions to poster presentations;
+- select the topics that best describe your abstract from both categories listed below.
+
+**Life science research field** (choose one)
+
+- Biomarkers
+- Clinical epidemiology
+- Ecology and agriculture
+- Public health
+- Environmental epidemiology
+- Infectious diseases
+- Preclinical research and safety evaluation
+- Genetic and omics data
+- Health services research and health economics
+- Drug and/or medical device development
+- Other biomedical research field
+
+**Methods** (choose at least one and up to three)
+
+- Bayesian methods
+- Causal inference
+- Design of experiments and clinical trials methodology
+- Estimands and treatment effect estimation
+- Evidence synthesis and meta-analysis
+- Generative AI and statistical research and education
+- Inference and hypothesis testing
+- Longitudinal and multilevel data analysis
+- Mathematical modelling
+- Measurement error and misclassification
+- Missing data
+- Methods for synthetic data, federated learning, and privacy-preserving analysis
+- Methods for open and reproducible research
+- Methods of analysis for complex data structures (e.g. high-dimensional, functional, imaging and multimodal data)
+- Nonparametric methods
+- Other biostatistical methods
+- Prediction modelling and diagnostic test accuracy evaluation
+- Psychometrics
+- Spatial statistics
+- Statistical modelling and machine learning
+- Statistical software
+- Survey methodology and sampling
+- Survival analysis

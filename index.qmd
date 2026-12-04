@@ -61,6 +61,9 @@ lightbox: true
 ::: {.callout-important}
 # Latest News
 
+**The call for abstracts is now open:**  
+Submit your abstract for an oral or poster presentation via [ConfTool](https://www.conftool.pro/roes2027) by **Friday, 26<sup>th</sup> February 2027**. Notification of acceptance will follow by Thursday, 25<sup>th</sup> March 2027. See [Calls](calls.qmd#abstracts) for details.
+
 **The calls for invited sessions, topic-contributed sessions and short courses are now open:**  
 Submit your proposals for [invited sessions](calls.qmd#invited-sessions), [topic-contributed sessions](calls.qmd#topic-contributed-sessions) and [short courses](calls.qmd#short-courses) by **Friday, 11<sup>th</sup> December 2026**. Notification of acceptance will follow by Wednesday, 23<sup>rd</sup> December 2026. See [Calls](calls.qmd) for details.
 
