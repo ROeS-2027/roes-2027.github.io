@@ -16,6 +16,7 @@ We are pleased to announce that the calls for invited and topic-contributed sess
 - [Invited sessions](#invited-sessions)
 - [Topic-contributed sessions](#topic-contributed-sessions)
 - [Short courses](#short-courses)
+- [Young Statisticians Session](#young-statisticians-session)
 
 Deadline for all three categories is Friday, December 11^th^, 2026 with notification of acceptance by Wednesday, December 23^rd^, 2026.
 
@@ -243,3 +244,27 @@ When submitting your abstract, you will be asked to
 - Statistical software
 - Survey methodology and sampling
 - Survival analysis
+
+## Young Statisticians Session
+
+The Young Statisticians Session (YSS) can be seen as a prestigious conference rehearsal. As a chosen Young Statistician, you will present your research in English in a friendly atmosphere with the opportunity to get feedback on your presentation (performance, content, layout, etc.). The selected Young Statisticians receive a certificate, their conference fees are covered by the Austro-Swiss Region (ROeS), they are invited to the conference dinner and the costs for 3 to 4 nights' accommodation in a mid-range hotel will be covered.
+
+<i class="bi bi-file-earmark-pdf"></i> [Download the flyer (PDF)](data/Flyer_YSS_ROeS2027_20261204.pdf){target="_blank"}
+
+### Who should apply?
+
+- Students finishing a Master's degree
+- Early-stage PhD students
+
+Your presentation should be based on your master's thesis work or your PhD's work in progress.
+
+### Application
+
+Please send your abstract in line with the general conference guidelines and a short CV in tabular form to [young.statisticians\@ibs-roes.org](mailto:young.statisticians@ibs-roes.org){.email}. Please also indicate whether this topic is related to your Master's or PhD thesis.
+
+**Deadline:** January 26, 2027  
+**Notification of decision:** February 19, 2027
+
+The YSS committee of the ROeS will review all submissions. You will be notified about the decision by February 19, 2027, before the regular ROeS submission deadline. If your abstract is not selected for the YSS, we strongly encourage you to resubmit your contribution following the standard conference procedure.
+
+We are looking forward to your application!

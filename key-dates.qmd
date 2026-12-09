@@ -39,6 +39,12 @@ key_dates <- list(
       "Deadline", ymd("2027-02-26"),
       "Notifications sent", ymd("2027-03-25")
     ),
+  "Young Statisticians Session" =
+    tribble(
+      ~ Item, ~ Date,
+      "Deadline", ymd("2027-01-26"),
+      "Notifications sent", ymd("2027-02-19")
+    ),
   "Award Applications" =
     tribble(
       ~ Item, ~ Date,
@@ -107,6 +113,13 @@ key_dates[["Invited Sessions"]] |>
 
 ```{r echo=F, message=F, warning=F}
 key_dates[["Abstract Submissions"]] |>
+  tidy_kable()
+```
+
+## Young Statisticians Session
+
+```{r echo=F, message=F, warning=F}
+key_dates[["Young Statisticians Session"]] |>
   tidy_kable()
 ```
 
