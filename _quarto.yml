@@ -29,6 +29,9 @@ website:
           href: committees.qmd
         - text: "Sponsorship"
           href: sponsorship.qmd
+        - text: "Arthur Linder Prize"
+          href: https://www.ibs-roes.org/roes_arthur_linder_prize_info.html
+          target: _blank
         - text: "Imprint"
           href: imprint-and-privacy-policy.qmd
       - text: "Conference Information"

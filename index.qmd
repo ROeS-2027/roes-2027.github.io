@@ -64,14 +64,12 @@ lightbox: true
 **The call for abstracts is now open:**  
 Submit your abstract for an oral or poster presentation via [ConfTool](https://www.conftool.pro/roes2027) by **Friday, 26<sup>th</sup> February 2027**. Notification of acceptance will follow by Thursday, 25<sup>th</sup> March 2027. See [Calls](calls.qmd#abstracts) for details.
 
-**The calls for invited sessions, topic-contributed sessions and short courses are now open:**  
-Submit your proposals for [invited sessions](calls.qmd#invited-sessions), [topic-contributed sessions](calls.qmd#topic-contributed-sessions) and [short courses](calls.qmd#short-courses) by **Friday, 11<sup>th</sup> December 2026**. Notification of acceptance will follow by Wednesday, 23<sup>rd</sup> December 2026. See [Calls](calls.qmd) for details.
-
 **The call for the Young Statisticians Session is now open:**  
 Master's and early-stage PhD students can apply to present their research at the [Young Statisticians Session](calls.qmd#young-statisticians-session) by **January 26<sup>th</sup>, 2027**. Notification of decision will follow by February 19<sup>th</sup>, 2027.
 
-**The ROeS 2027 website is up and the conference date and location are confirmed:**  
-The 35<sup>th</sup> Conference of the [Austro-Swiss Region (ROeS)](https://www.ibs-roes.org) of the [International Biometric Society (IBS)](https://www.biometricsociety.org) will take place from 16<sup>th</sup> to 19<sup>th</sup> August 2027, at the [**University of Bern**](https://www.unibe.ch) in [**Bern**](https://bern.com)**, Switzerland**.
+**The calls for invited sessions, topic-contributed sessions and short courses are now closed:**
+
+The submission deadline was Friday, 11<sup>th</sup> December 2026. See the [Archive section of Calls](calls.qmd#archive) for details.
 
 :::
 
